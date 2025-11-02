@@ -1,0 +1,27 @@
+{
+  "name": "url-shortener",
+  "version": "1.0.0",
+  "description": "short url generator",
+  "main": "index.js",
+  "scripts": {
+    "test": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/srivaniganji/url-shortener.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/srivaniganji/url-shortener/issues"
+  },
+  "homepage": "https://github.com/srivaniganji/url-shortener#readme",
+  "keywords": [],
+  "dependencies": {
+    "express": "^5.1.0",
+    "json": "^11.0.0",
+    "mongoose": "^8.19.2",
+    "router": "^2.2.0",
+    "shortid": "^2.2.17"
+  }
+}
